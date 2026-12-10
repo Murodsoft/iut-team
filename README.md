@@ -53,15 +53,15 @@ On Windows, this command can also be used:
 
 ### Account registration, categories and product selection
 
-![Account registration, categories and product selection](screenshots/categories-products.png)
+![Account registration, categories and product selection](categories-products.png)
 
 ### Product cancellation
 
-![Product cancellation](screenshots/product-cancellation.png)
+![Product cancellation](product-cancellation.png)
 
 ### Successful payment
 
-![Successful payment](screenshots/payment-successful.png)
+![Successful payment](payment-successful.png)
 
 ## Technologies Used
 
@@ -76,10 +76,9 @@ On Windows, this command can also be used:
 
         iut-team/
         ├── README.md
+        ├── categories-products.png
+        ├── product-cancellation.png
+        ├── payment-successful.png
         ├── src/
         │   └── team_project.py
-        ├── screenshots/
-        │   ├── categories-products.png
-        │   ├── product-cancellation.png
-        │   └── payment-successful.png
         └── IUT_MARKET_PCAD_Presentation.pptx
